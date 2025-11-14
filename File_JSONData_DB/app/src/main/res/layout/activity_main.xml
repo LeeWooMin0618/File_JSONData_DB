@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".MainActivity">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/materialToolbar"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="?attr/colorPrimary"
+            android:minHeight="?attr/actionBarSize"
+            android:theme="?attr/actionBarTheme"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <Button
+            android:id="@+id/btnFileProcess"
+            android:layout_width="175dp"
+            android:layout_height="42dp"
+            android:layout_marginTop="80dp"
+            android:text="File 사용"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/materialToolbar" />
+
+        <Button
+            android:id="@+id/btnDBProcess"
+            android:layout_width="183dp"
+            android:layout_height="41dp"
+            android:text="Database 사용"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnFileProcess"
+            app:layout_constraintVertical_bias="0.136" />
+
+        <Button
+            android:id="@+id/btnJsonProcess"
+            android:layout_width="167dp"
+            android:layout_height="38dp"
+            android:layout_marginStart="127dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="117dp"
+            android:layout_marginBottom="8dp"
+            android:text="JSON 데이터 처리"
+            app:layout_constraintBottom_toTopOf="@+id/btnDBProcess"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnFileProcess" />
+
+        <Button
+            android:id="@+id/btnDBProcess2"
+            android:layout_width="183dp"
+            android:layout_height="41dp"
+            android:text="Database 사용2 - Group"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/btnDBProcess"
+            app:layout_constraintVertical_bias="0.056" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>
